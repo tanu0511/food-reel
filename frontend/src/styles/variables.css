@@ -1,0 +1,76 @@
+/* ==========================================================================
+   Design Tokens — single source of truth for the whole app.
+   Light values live in :root, dark overrides sit inside the
+   prefers-color-scheme media query so theming follows system settings
+   automatically with zero JS.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* Brand */
+  --color-primary: #ff6a3d;
+  --color-primary-strong: #e6501f;
+  --color-primary-soft: #ffe4d8;
+
+  /* Surfaces */
+  --color-bg: #faf9f7;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f4f2ef;
+  --color-border: #e9e5df;
+
+  /* Text */
+  --color-text: #1c1b1a;
+  --color-text-muted: #6f6b66;
+  --color-text-on-primary: #ffffff;
+
+  /* Feedback */
+  --color-focus-ring: rgba(255, 106, 61, 0.25);
+  --color-shadow: rgba(28, 27, 26, 0.08);
+
+  /* Brand panel gradient */
+  --gradient-brand: linear-gradient(155deg, #ff6a3d 0%, #ff3d77 55%, #7a3dff 100%);
+
+  /* Typography */
+  --font-base: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+
+  /* Motion */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #ff8560;
+    --color-primary-strong: #ffa07a;
+    --color-primary-soft: rgba(255, 133, 96, 0.14);
+
+    --color-bg: #121212;
+    --color-surface: #1a1a1a;
+    --color-surface-alt: #212121;
+    --color-border: #2c2c2c;
+
+    --color-text: #f3f2f0;
+    --color-text-muted: #a3a19d;
+    --color-text-on-primary: #1c1b1a;
+
+    --color-focus-ring: rgba(255, 133, 96, 0.28);
+    --color-shadow: rgba(0, 0, 0, 0.4);
+
+    --gradient-brand: linear-gradient(155deg, #ff6a3d 0%, #d6316b 55%, #5a2fcf 100%);
+  }
+}

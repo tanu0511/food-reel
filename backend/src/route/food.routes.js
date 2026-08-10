@@ -10,7 +10,15 @@ const upload = multer({
 
 //api/food/ [protected]
 router.post("/", authMiddleware.authFoodPartnerMiddleware,
-    upload.single('video'),
+    upload.any(),
      foodController.createFood);
+
+
+//GET api/food/ [protected]
+
+router.get("/",
+    authMiddleware.authUserMiddleware,
+    foodController.getFoodItems
+)
 
 module.exports = router;
